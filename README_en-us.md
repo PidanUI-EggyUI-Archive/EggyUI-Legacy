@@ -1,85 +1,86 @@
-﻿# EggyUI
+﻿# EggyUI-Legacy
 
-**English** | [简体中文](README.md)
+[简体中文](README.md) | **English**
 
-If you find GitHub too slow to access in China, you can check the project’s page on Gitee: [https://gitee.com/system-light/EggyUI/tree/master/](https://gitee.com/system-light/EggyUI/tree/master/)
-
-> **⚠️ Project Status Announcement**
+> **⚠️ Project Status Notice**
 >
-> **The EggyUI project has been officially archived, and all development and maintenance have ceased.** This repository serves as the final archive of the project’s legacy. The following content is for historical record only.
+> **The EggyUI project has been rebased on EggyUI-SE and resumed development as of April 11, 2026.** The original repository has been archived as EggyUI-Legacy, serving as the final archive of the project's legacy. The content below is historical record. For new version development, please refer to the new [EggyUI](https://github.com/QiXiaoLight/EggyUI) repository.
 
 ## 🎮 Project Introduction
-EggyUI was a customization theme pack designed specifically for Windows desktop, inspired by the art style of the NetEase game *Eggy Party*. Its lifecycle has now concluded.
+
+EggyUI was a Windows desktop customization theme pack inspired by NetEase's game *Eggy Party*. It launched in July 2024, was first archived in October 2025, and was rebased and revived by a new development team in April 2026.
 
 > [!NOTE]
 > **Important Notes**
-> 1.  **Platform Limitation**: It is designed solely for Windows desktop and cannot be used on mobile or other operating systems.
-> 2.  **Fan Creation**: This project is a fan-made derivative work and must not be used for any commercial purposes.
-> 3.  **Non-Commercial Nature**: Any form of commercial use is prohibited.
-> 4.  **Asset Sources**:
->     *   No decompiled/unpacked assets from *Eggy Party* were used.
->     *   All visual elements were sourced legally or recreated by the team.
-> 5.  **Trademarks and Attribution**:
->     *   This project is not affiliated with Microsoft Corporation or NetEase.
->     *   Windows is a registered trademark of Microsoft.
->     *   *Eggy Party* is a registered trademark of NetEase Games.
+> 1. **Platform Restriction**: Windows desktop only. Not usable on mobile or other operating systems.
+> 2. **Fan Creation**: This is a fan-made, non-commercial project.
+> 3. **Non-Commercial**: Commercial use is strictly prohibited.
+> 4. **Asset Sources**:
+>    * No unpacked or extracted assets from *Eggy Party* were used.
+>    * All visual elements came from legal channels or were recreated by the team.
+> 5. **Trademarks and Attribution**:
+>    * This project is not affiliated with Microsoft Corporation or NetEase.
+>    * Windows is a registered trademark of Microsoft Corporation.
+>    * *Eggy Party* is a registered trademark of NetEase Games.
 
 ## 🌟 About EggyUI
-*   **Nature**: A non-profit, fan-made creation.
-*   **Developers**: Initiated by [BSOD-MEMZ](https://github.com/BSOD-MEMZ) and maintained by a community of developers. (**As of October 2025, the team has effectively dissolved.**)
-*   **Positioning**: A feature-rich Windows desktop personalization theme pack.
-*   **Copyright & Trademark Notice**:
-    *   Copyright for the original game assets belongs to NetEase.
-    *   Windows and its related trademarks belong to Microsoft.
 
-## ✨ EggyUI Development History and End
+* **Nature**: Non-profit fan creation.
+* **Developers**: Initiated by [BSOD-MEMZ](https://github.com/BSOD-MEMZ) and maintained by a community of developers. (**As of October 2025, the original team had effectively disbanded.**)
+* **Positioning**: A feature-rich Windows desktop customization theme pack.
+* **Copyright and Trademark Notice**:
+   * Original game assets are copyrighted by NetEase.
+   * Windows and its related trademarks are owned by Microsoft Corporation.
 
-*   **Origin and Early Versions (2024)**:
-    *   The project began in April 2024, initially designing a Shell interface for a Windows PE maintenance system named EggyOS.
-    *   **July 22, 2024**: EggyUI 1.0 released, supporting only Windows 11.
-    *   **August 8, 2024**: EggyUI 2.0 released as a standalone installer, but was heavily criticized for its complex installation process.
+## ✨ EggyUI Development History and Endpoint
 
-*   **The 2.5 Experiment and Its Issues (2025)**:
-    *   **January 25, 2025**: EggyUI 2.5 system image released. This version used a pre-deployed Windows 11 24H2 environment for packaging and introduced acrylic effects. It included deeply customized installation interfaces, *Eggy Party* mouse pointers, and more. However, this version also exposed significant compatibility issues with the system image and stability risks associated with underlying components written in the Chinese programming language E.
+* **Origins and Early Versions (2024)**:
+   * The project began in April 2024, initially as a Shell interface for a Windows PE maintenance system called EggyOS.
+   * **July 22, 2024**: EggyUI 1.0 released, supporting only Windows 11.
+   * **August 8, 2024**: EggyUI 2.0 released as a standalone installer, but was heavily criticized for its complex installation process.
 
-*   **The 3.0 Setback and Team Rifts (2025)**:
-    *   **Mid-March 2025**: The project's core communication group was unexpectedly disbanded, **resulting in the loss of critical 3.0 installation packages and resource files**, halting development. The project was later salvaged by a community member using local backups.
-    *   **May 2025**: Core developer **Sylphy** left the team. Serious disagreements arose within the team regarding the project's future, leading to a "temporary dissolution" announcement. Although opposed by the founder and others, team morale and cohesion suffered irreversible damage.
-    *   **Unrealized Vision**: The planned AI-powered desktop pet ("Eggy Desktop Pet"), developed in Python for version 3.0, was ultimately abandoned due to technical complexity, failure of dependent services, and the departure of core developers.
+* **The 2.5 Attempt and Issues (2025)**:
+   * **January 25, 2025**: EggyUI 2.5 system image released. This version adopted a pre-deployment environment based on Windows 11 24H2, introducing acrylic effects. It included a deeply customized setup interface, *Eggy Party* mouse pointers, and more. However, it also exposed compatibility issues with the system image and stability risks in the underlying Easy Language components.
 
-*   **The Final Version: Innovations in 3.5 (2025)**:
-    *   Driven by the remaining developers, the project underwent a final technological overhaul.
-    *   Core components were **rewritten using the .NET framework** to address performance, security, and maintainability issues present in the E-language components.
-    *   A **Windows system image with unattended automated deployment** was adopted as the installation method.
-    *   **July 22, 2025** (on the project's first anniversary), the EggyUI 3.5 system image was released as the **final version** of the project.
+* **The 3.0 Turbulence and Team Rifts (2025)**:
+   * **Mid-March 2025**: The project's core chat group was unexpectedly disbanded, **leading to the loss of critical 3.0 installer and resource files**, halting development. Community members later salvaged the project using local backups, preserving a spark.
+   * **May 2025**: Core developer **Sylphy** left. The team became severely divided over the project's future, leading to a "temporary dissolution" announcement. Although opposed by the founder and others, team morale and cohesion suffered irreversible damage.
+   * **Unrealized Concept**: The Python-developed AI "Eggy Desktop Pet" planned for version 3.0 was ultimately abandoned due to technical complexity, dependency service failures, and the departure of the core developer.
 
-*   **The End of the Project**:
-    *   **Final State**: EggyUI 3.5 is the **final official version** of this project. The team will **no longer produce** any new system images or versions adapted for other systems (such as Windows 10). Furthermore, the previously planned **standalone installer has been confirmed as canceled**.
-    *   **Team Dissolution**: Project founder BSOD-MEMZ and other core developers have all departed. As of October 2025, the project team has effectively dissolved and no longer conducts any form of development, maintenance, or recruitment. So-called "EggyUI 4.0" or any form of "revival" does not exist in any planned form.
+* **The Final Version: 3.5's Innovation (2025)**:
+   * Driven by the remaining developers, the project underwent a final technical overhaul.
+   * Core components were **rewritten in .NET** to address the performance, security, and maintainability issues of the Easy Language components.
+   * Adopted a **Windows system image with unattended automated deployment** installation method.
+   * **July 22, 2025** (the project's first anniversary): EggyUI 3.5 system image was released as the **project's final version**.
+
+* **Project's First Archive and Rebase**:
+   * **First Archive**: EggyUI 3.5 was officially archived on October 5, 2025, with the original team ceasing development and maintenance.
+   * **Chat Group Dissolution**: EggyUI communication groups (882583677 and 497355254) were disbanded in January 2026 and November 2025 respectively; the group numbers were later reused by other groups.
+   * **Rebase and Revival**: On April 11, 2026, a new development team rebased the project on EggyUI-SE and resumed development. The original repository was archived as EggyUI-Legacy, with the main name inherited by the active security-focused customization branch.
 
 ## 🤝 Contributors
 
 Thanks to all developers who contributed to the EggyUI project:
-*   **[BSOD-MEMZ](https://github.com/BSOD-MEMZ)** - Project Founder
-*   **冷落的小情绪 ([SYSTEM-LIGHT](https://github.com/SYSTEM-LIGHT))** - Core Developer, main driver behind EggyUI 3.5 and final project maintainer
-*   **Sylphy** - Early Core Developer
-*   **red.blue.light** - Core Developer
-*   **20年冬 (爱苏璇儿)** - Testing and Promotion
-*   **神不搞我搞 (formerly 光光猫猫, 宣传蛋)** - Early Planning and Promotion
+* **[BSOD-MEMZ](https://github.com/BSOD-MEMZ)** - Project Founder
+* **SYSTEM-LIGHT** - Core Developer, primary driver of EggyUI 3.5 and maintainer in the project's final stages
+* **Sylphy** - Early Core Developer
+* **red.blue.light** - Core Developer
+* **20 Winter (Ai Su Xuan Er)** - Testing and Promotion
+* **God Doesn't Mess With Me (formerly Guang Guang Mao Mao, Promotion Eggy)** - Early Planning and Promotion
 
 (Thanks to all members who participated!)
 
-## ⚠️ Reflection: Why It Ended Here
+## ⚠️ Reflection: Why It Stopped Here
 
-The demise of EggyUI was ultimately not due to technical limitations, but stemmed from long-accumulated and unresolved governance crises within the team.
+The initial end of EggyUI stemmed not from technical bottlenecks, but from long-standing, unresolved governance crises within the team.
 
-*   **Technical Debt**: The extensive early use of the Chinese programming language E led to inherent flaws in components, sowing the seeds for future compatibility and performance issues. Although a shift to .NET occurred later, the cost of refactoring was prohibitively high.
-*   **Fragile Management**: The project lacked effective decision-making mechanisms and a stable management structure. Critical permissions were centralized without checks and balances, leading to inadequate crisis response (e.g., file loss during group dissolution).
-*   **Communication Barriers**: Poor communication among core members and opaque decision-making processes led to frequent changes in direction, draining development enthusiasm.
-*   **Contributor Attrition**: The successive departure of core developers directly hollowed out the project's technical continuity and innovation capacity.
+* **Technical Debt**: The extensive use of Easy Language in early versions led to inherent component flaws, laying the groundwork for subsequent compatibility and performance issues. While a later shift to .NET occurred, the cost of refactoring was high.
+* **Fragile Management**: The project lacked effective decision-making mechanisms and stable management structures. Key permissions were concentrated without checks and balances, leading to inadequate responses during crises (e.g., file loss due to group disbandment).
+* **Communication Barriers**: Poor communication among core members, non-transparent key decisions, and frequent shifts in direction drained development enthusiasm.
+* **Contributor Attrition**: The successive departures of core developers directly depleted the project's capacity for technical continuity and innovation.
 
-The creation and maintenance of this repository aim to preserve a complete technical archive and historical lesson for this once passionate project. It documents an exploration into Windows desktop customization and serves as a witness to the common challenges loosely organized teams can face without effective governance.
+The creation and maintenance of this repository aim to preserve a complete technical archive and historical lessons for this once-passionate project. It documents an exploration of Windows desktop customization and witnesses the common challenges faced by loosely organized teams lacking effective governance. The project has now been rebased and revived by a new team, but this history deserves to be remembered.
 
-**To all users who ever supported, used, or even sponsored EggyUI, we extend our sincerest gratitude. The story has ended, but the code and its lessons remain.**
+**To all users who once supported, used, or even sponsored EggyUI, we extend our sincerest gratitude. The story once came to an end, but the code and the lessons endure, continuing in a new branch.**
 
-![Eggy UI 3.5 Promotional Image](Promo.png "Eggy UI 3.5")
+![Eggy UI 3.5 Promo Image](Promo.png "Eggy UI 3.5")
